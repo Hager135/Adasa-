@@ -1,0 +1,121 @@
+.footer {
+    background-color: #0a0a0a; 
+    padding: 60px 0 20px;
+    color: #fff;
+}
+
+.title {
+    color: #f26522; 
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    position: relative;
+    margin-right: 30px;
+}
+
+.title::after {
+    content: "";
+    position: absolute;
+    right: -35px; 
+    top: 50%;
+    width: 30px;
+    height: 2px;
+    background-color: #f26522;
+}
+
+.text {
+    color: #a0a0a0;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.link {
+    color: #a0a0a0 !important;
+    font-size: 14px;
+    display: block;
+    margin-bottom: 25px;
+    transition: 0.3s;
+}
+
+.link:hover {
+    color: #f26522 !important;
+}
+
+.input {
+    background-color: #1a1a1a !important; 
+    border: 1px solid #333 !important;
+    color: #fff !important;               
+    border-radius: 8px !important;        
+    padding: 12px 15px !important;        
+    text-align: right;                  
+}
+
+.input:focus {
+    background-color: #1a1a1a !important;
+    border-color: #f26522 !important;     
+    box-shadow: none !important;          
+    color: #fff !important;
+}
+
+.btnOrange {
+    background-color: #f26522 !important;
+    border: none !important;
+    border-radius: 25px !important;      
+    padding: 12px !important;
+    font-weight: 600 !important;
+    transition: 0.3s ease;
+}
+
+.input::placeholder {
+    color: #666 !important;
+    font-size: 13px;
+}
+
+
+.logoBox {
+    background-color: #f26522;
+    color: white;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.socialIcon {
+    width: 35px;
+    height: 35px;
+    background-color: #1a1a1a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    color: #66615C !important;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.socialIcon:hover {
+    background-color: #f26522;
+    color: white !important;
+}
+
+.hr {
+    border-color:rgb(173, 169, 169);
+}
+
+.copyright, .footerLinks a {
+    color: #66615C !important; 
+    font-size: 13px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.heartIcon {
+    color: #f26522 !important; 
+    font-size: 14px;
+}
+
+

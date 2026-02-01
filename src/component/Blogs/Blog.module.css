@@ -1,0 +1,340 @@
+/* Hero Section */
+.heroWrapper {
+    background-color: #050505;
+    background-image: 
+        linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+    background-size: 50px 50px; 
+    position: relative;
+    padding-top: 100px !important;
+    padding-bottom: 0 !important;
+    display: block !important; 
+}
+
+
+.badgeWrapper {
+    background: rgba(242, 101, 34, 0.1);
+    border: 1px solid rgba(242, 101, 34, 0.2);
+    border-radius: 20px;
+    display: inline-block;
+    padding: 5px 20px;
+}
+
+.badgeText { color: #fff; font-size: 14px; }
+.badgeDots { color: #f26522; margin-left: 10px; }
+
+.orangeText { color: #f26522; }
+
+.mainTitle {
+    font-size: 4.5rem;
+    font-weight: 800;
+    line-height: 1.2;
+    color: #fff;
+}
+
+.subTitle {
+    color: #989797;
+    font-size: 1.125rem;
+    font-weight: 400;
+}
+
+/* sub header */
+.subHeader {
+  background-color: #0a0a0a;
+  border-bottom: 1px solid #1a1a1a;
+  z-index: 1050; 
+  position: sticky;
+  top: 0;
+  margin-top: 40px; 
+  width: 100%;
+}
+
+.filterBtn {
+  background: #111;
+  color: #888;
+  border: 1px solid #222;
+  padding: 6px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: 0.3s;
+  outline: none !important;
+}
+
+.filterBtn:hover,
+.filterBtn:focus, 
+.filterBtn:active,
+.filterBtn:focus-visible {
+    outline: none !important;
+    border-color: #FF6B00 !important;
+    box-shadow: none !important; 
+}
+
+.active {
+  background-color: #FF6B00 !important; 
+  color: #fff !important;
+  border-color: #FF6B00 !important;
+  outline: none !important;
+}
+
+.searchWrapper {
+  position: relative;
+  min-width: 280px;
+}
+
+.searchWrapper i {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #555;
+}
+
+.searchInput {
+  width: 100%;
+  background: #111;
+  border: 1px solid #222;
+  border-radius: 10px;
+  padding: 10px 40px 10px 15px;
+  color: #fff;
+  font-size: 14px;
+  outline: none;
+}
+
+.searchInput:focus {
+  border-color: #FF6B00;
+}
+
+.blogWrapper {
+  background-color: #0c0c0c !important; 
+  min-height: 100vh;
+  padding-bottom: 40px; 
+  overflow: visible !important; 
+}
+
+.grayText{ color: #A1A1A1; }
+
+.viewBtn {
+  background: #1a1a1a;
+  border: 1px solid #333;
+  color: #fff;
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.activeView {
+  background: #FF6B00 !important; 
+  border-color: #FF6B00 !important;
+}
+
+.postCard {
+  background: #141414;
+  border-radius: 20px;
+  overflow: hidden;
+  height: 100%;
+  border: 1px solid #222;
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+.postCard:hover .cardTitle {
+  color: #FF6B00 !important; 
+}
+
+.postCard:hover {
+  transform: translateY(-10px);
+}
+
+.imageWrapper {
+  position: relative;
+  height: 220px;
+}
+
+.cardImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cardCategoryBadge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: rgba(0, 0, 0, 0.7);
+  color: #fff;
+  padding: 4px 12px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+.cardBody {
+  padding: 20px;
+}
+
+.cardTitle {
+  color: #fff;
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+.cardExcerpt {
+  color: #888;
+  font-size: 0.9rem;
+  font-weight: 400;
+  overflow: hidden;
+}
+
+.arrowCircle {
+  width: 35px;
+  height: 35px;
+  background: #1a1a1a;
+  border: 1px solid #333;
+  color: #ff6b00;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.postCard:hover .arrowCircle {
+  background-color: #FF6B00; 
+  border-color: #FF6B00;
+  color: #000000;            
+}
+
+.miniAvatar {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.customHr {
+  border: 0;             
+  height: 1px;           
+  background-color: #ffffff; 
+  opacity: 0.1;          
+  margin: 2rem 0;        
+  width: 100%;
+}
+
+.cardWrapper {
+    background: #111;
+    border-radius: 24px;
+    overflow: hidden;
+    border: 1px solid #222;
+    transition: 0.3s;
+    height: 100%;
+}
+
+.cardWrapper:hover {
+    border-color: #f26522;
+    transform: translateY(-5px);
+}
+
+.articleImg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    min-height: 300px; 
+}
+
+.featuredBadge {
+    position: absolute;
+    top: 15px;
+    right:15px ;
+    background: #f26522;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 10px;
+    font-size: 12px;
+    z-index: 2;
+}
+
+.readMoreLink {
+    color: #f26522 !important;
+}
+
+.categoryBadge {
+    background: rgba(242, 101, 34, 0.15);
+    color: #f26522;
+    padding: 4px 12px;
+    border-radius: 8px;
+    font-size: 12px;
+}
+
+.authorImg {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid #333;
+}
+.statusDot {
+    position: absolute;
+    bottom: 2px;
+    left: 2px; 
+    width: 15px;
+    height: 15px;
+    background-color: #f26522;
+    border: 2px solid #111; 
+    border-radius: 50%;
+    z-index: 3;
+}
+
+
+.paginationSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.paginationWrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #141414; 
+  padding: 10px 15px;
+  border-radius: 12px;
+  border: 1px solid #222;
+}
+
+.pageNumber {
+  width: 38px;
+  height: 38px;
+  background: #1a1a1a;
+  border: none;
+  color: #888;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+}
+
+.activePage {
+  background: #FF6B00 !important;
+  color: #fff !important;
+}
+
+.pageArrow {
+  background: transparent;
+  border: none;
+  color: #555;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+}
+
+.pageArrowActive {
+  color: #fff;
+}
